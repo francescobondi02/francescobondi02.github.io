@@ -77,6 +77,21 @@ const INSTRUMENT_TITLES: Record<InstrumentKind, string> = {
   synth: 'Poly Synth · 5 Pads',
 };
 
+function renderSkimText(text: string): DocumentFragment {
+  const frag = document.createDocumentFragment();
+  const parts = text.split(/\*\*([^*]+)\*\*/g);
+  for (let i = 0; i < parts.length; i += 1) {
+    const part = parts[i];
+    if (!part) continue;
+    frag.append(
+      i % 2 === 1
+        ? el('strong', { className: 'skim-hl' }, part)
+        : document.createTextNode(part)
+    );
+  }
+  return frag;
+}
+
 function linkAttrs(className: string, href: string): ElAttrs {
   const isMail = href.startsWith('mailto:');
   return {
@@ -1463,7 +1478,7 @@ export function createPortfolioUI(
       cardMetaEl.hidden = true;
       cardTitleEl.textContent = prop.label;
 
-      instSubtitleEl.textContent = prop.summary ?? island.sequencePrompt;
+      instSubtitleEl.replaceChildren(renderSkimText(prop.summary ?? island.sequencePrompt));
       instVoiceLabelEl.textContent = INSTRUMENT_TITLES[instKind];
       instMuteWarnBtn.hidden = soundEnabled;
       instKeysGrid.className = `instrument-keys is-${instKind}`;
@@ -1568,7 +1583,11 @@ export function createPortfolioUI(
       cardTitleEl.textContent = prop.label;
 
       milestonePane.append(
-        el('p', { className: 'modal-lead-summary island-summary' }, prop.summary ?? island.summary)
+        el(
+          'p',
+          { className: 'modal-lead-summary island-summary' },
+          renderSkimText(prop.summary ?? island.summary)
+        )
       );
 
       if (prop.stats && prop.stats.length > 0) {
@@ -1590,7 +1609,7 @@ export function createPortfolioUI(
       if (bullets.length > 0) {
         const list = el('ul', { className: 'modal-clean-bullets micro-bullets' });
         for (const bullet of bullets) {
-          list.append(el('li', undefined, bullet));
+          list.append(el('li', undefined, renderSkimText(bullet)));
         }
         milestonePane.append(list);
       }
@@ -1661,14 +1680,14 @@ export function createPortfolioUI(
       cardTitleEl.textContent = island.title;
 
       milestonePane.append(
-        el('p', { className: 'modal-lead-summary island-summary' }, island.summary)
+        el('p', { className: 'modal-lead-summary island-summary' }, renderSkimText(island.summary))
       );
 
       const topHighlights = island.highlights.slice(0, 2);
       if (topHighlights.length > 0) {
         const list = el('ul', { className: 'modal-clean-bullets micro-bullets' });
         for (const bullet of topHighlights) {
-          list.append(el('li', undefined, bullet));
+          list.append(el('li', undefined, renderSkimText(bullet)));
         }
         milestonePane.append(list);
       }
@@ -1860,7 +1879,7 @@ export function createPortfolioUI(
           el(
             'div',
             { className: 'cv-acc-submeta' },
-            item.summary ? el('p', { className: 'cv-acc-summary' }, item.summary) : null,
+            item.summary ? el('p', { className: 'cv-acc-summary' }, renderSkimText(item.summary)) : null,
             item.location ? el('span', { className: 'cv-acc-location' }, item.location) : null
           )
         );
@@ -1869,7 +1888,7 @@ export function createPortfolioUI(
       if (item.bullets.length > 0) {
         const bulletsList = el('ul', { className: 'cv-acc-bullets' });
         for (const bullet of item.bullets) {
-          bulletsList.append(el('li', undefined, bullet));
+          bulletsList.append(el('li', undefined, renderSkimText(bullet)));
         }
         bodyChildren.push(bulletsList);
       }

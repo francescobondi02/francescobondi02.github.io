@@ -22,11 +22,11 @@ export const PROFILE: ProfileData = {
       period: 'Sep 2026 – Present',
       islandId: 'summit-spatial-ai',
       summary:
-        'Generative 3D hand-object interaction with VQ-VAE + LoRA-tuned Qwen2.5-0.5B on 8× H100 GPUs.',
+        'Generative **3D hand-object interaction** with **VQ-VAE + Qwen2.5-0.5B LoRA** on **8× H100**.',
       bullets: [
-        'Python & PyTorch pipeline pairing VQ-VAE motion tokens with LLMs for 3D hand-object interaction.',
-        'Fine-tuning Qwen2.5-0.5B with LoRA and extended motion vocabulary across an 8× H100 Azure ML node.',
-        'Built custom LLM agent skills to submit, monitor, and diagnose distributed cloud training runs.',
+        'PyTorch pipeline pairing **VQ-VAE motion tokens** with LLMs for 3D manipulation.',
+        'Distributed **LoRA fine-tuning** on an **8× H100 Azure ML** node.',
+        'Built **LLM agent skills** to submit, monitor, and debug cloud training jobs.',
       ],
     },
     {
@@ -36,11 +36,11 @@ export const PROFILE: ProfileData = {
       period: 'Mar 2026 – Aug 2026',
       islandId: 'amazon-madrid',
       summary:
-        'Shipped a production multi-agent AWS workflow for Fire TV triage; earned an "Inclined" return outcome.',
+        'Shipped a production **multi-agent AWS workflow** for Fire TV triage; earned **"Inclined"**.',
       bullets: [
-        'Automated 5 failure-triage steps in Python & Java on AWS Bedrock, AgentCore, and DynamoDB with CI/CD.',
-        'Processed ~840 failed tests across 98 runs and automated 234 ticket actions in 2 weeks (90% reuse).',
-        'Built a daily-refreshed MCP code knowledge graph still used by the team; earned an "Inclined" outcome.',
+        'Automated **5 triage steps** in Python & Java on **AWS Bedrock**, AgentCore, and DynamoDB.',
+        'Handled **~840 failed tests** across 98 runs; **234 automated tickets** in 2 weeks (**90% reuse**).',
+        'Built a daily **MCP code knowledge graph** still used in production by the team.',
       ],
     },
     {
@@ -50,10 +50,10 @@ export const PROFILE: ProfileData = {
       period: 'Sep 2025 – Dec 2025',
       islandId: 'eth-zurich',
       summary:
-        'Analyzed visual representation alignment across multimodal LLM transformer layers (LLaVA, VIRAL).',
+        'Studied **visual representation alignment** across multimodal LLM layers (**LLaVA, VIRAL**).',
       bullets: [
-        'Built attention visualization and feature-probing tools for multimodal vision-language transformers.',
-        'Studied cross-layer visual alignment across LLaVA and VIRAL representations.',
+        'Built **attention visualization** and feature-probing tools for vision-language models.',
+        'Analyzed cross-layer visual alignment in **LLaVA** and **VIRAL**.',
       ],
       links: [
         { label: 'GitHub — VIRAL', url: 'https://github.com/francescobondi02/VIRAL' },
@@ -68,10 +68,10 @@ export const PROFILE: ProfileData = {
       period: 'Sep 2024 – Mar 2027 expected',
       islandId: 'eth-zurich',
       summary:
-        'Graduate focus on multimodal vision, deep learning, probabilistic AI, and 3D generative robotics.',
+        '**GPA 5.3/6.0** — focus on multimodal vision, deep learning, and 3D generative robotics.',
       bullets: [
-        'Coursework: Advanced Machine Learning, Probabilistic AI, Deep Learning, and Large Language Models.',
-        'Research across CVG Lab (multimodal LLMs) and Microsoft Spatial AI Lab (3D hand-object generation).',
+        'Core courses: **Advanced ML**, Probabilistic AI, **Deep Learning**, and **LLMs**.',
+        'Research at **ETH CVG Lab** and **Microsoft Spatial AI Lab**.',
       ],
     },
     {
@@ -81,10 +81,10 @@ export const PROFILE: ProfileData = {
       period: 'Sep 2023 – Mar 2024',
       islandId: 'tum-munich',
       summary:
-        'International Informatics exchange and first rigorous computer science exams in English abroad.',
+        'First semester abroad — upper-division **Informatics exams in English**.',
       bullets: [
-        'Completed upper-division Informatics coursework and demanding technical exams in English.',
-        'Collaborated in international engineering teams in Munich.',
+        'Completed rigorous **Informatics coursework** and exams in English.',
+        'Collaborated in international engineering teams in **Munich**.',
       ],
     },
     {
@@ -94,10 +94,10 @@ export const PROFILE: ProfileData = {
       period: 'Sep 2021 – Jul 2024',
       islandId: 'polimi-milan',
       summary:
-        'Graduated top honors (110/110 cum laude) with two merit scholarships in Computer Science & Engineering.',
+        'Graduated **110/110 cum laude** with **2 merit scholarships**.',
       bullets: [
-        'Graduated 110/110 cum laude across algorithms, systems, databases, software engineering, and ML.',
-        'Awarded Best Freshmen and Outstanding Non-Resident Students merit scholarships.',
+        'Top honors across **algorithms, systems, databases, SWE**, and ML.',
+        'Won **Best Freshmen** and **Outstanding Non-Resident Students** scholarships.',
       ],
     },
   ],
@@ -109,10 +109,10 @@ export const PROFILE: ProfileData = {
       period: '2025',
       islandId: 'summit-spatial-ai',
       summary:
-        'Sub-second on-device indoor navigation from a single RGB image using LoRA-tuned Phi-3.',
+        '**Sub-second** on-device indoor guidance from a single RGB frame via **Phi-3 LoRA**.',
       bullets: [
-        'Fine-tuned Phi-3 with LoRA to generate real-time spoken indoor guidance from single RGB frames.',
-        'Rated comparable to GPT-4 on instruction clarity and naturalness in human evaluations.',
+        'Fine-tuned **Phi-3 with LoRA** for real-time spoken indoor directions.',
+        'Rated **comparable to GPT-4** on clarity and naturalness by human evaluators.',
       ],
       links: [
         { label: 'GitHub — CNSG', url: 'https://github.com/rzninvo/CNSG' },
@@ -125,10 +125,10 @@ export const PROFILE: ProfileData = {
       period: '2025 – 2026',
       islandId: 'eth-zurich',
       summary:
-        'Interactive browser walkthrough of GPT internals from tokenization to FlashAttention and MoE.',
+        'Interactive browser tour of **GPT internals** — attention, **RoPE, FlashAttention & MoE**.',
       bullets: [
-        'Zoomable step-by-step visuals for embeddings, multi-head attention, RoPE, KV cache, FlashAttention, and MoE.',
-        'Built in zero-dependency vanilla HTML, CSS, and JavaScript for instant browser exploration.',
+        'Step-by-step visuals for **embeddings, attention, RoPE, KV cache, FlashAttention**, and **MoE**.',
+        'Zero-dependency **HTML, CSS & JS** — runs instantly in any browser.',
       ],
       links: [
         { label: 'Live App', url: 'https://francescobondi02.github.io/ml-visualization/' },
@@ -142,10 +142,10 @@ export const PROFILE: ProfileData = {
       period: '2024 – 2026',
       islandId: 'polimi-milan',
       summary:
-        'Online 4-player Italian card game with behavioral-cloning and PPO self-play AI bots.',
+        'Online **4-player card game** powered by **behavioral-cloning + PPO self-play** bots.',
       bullets: [
-        'Full-stack real-time multiplayer engine built with React, TypeScript, Node.js, and PostgreSQL.',
-        'Trained RL bots via behavioral cloning + PPO self-play, promoted through confidence-interval evals.',
+        'Full-stack multiplayer in **React, TypeScript, Node.js**, and **PostgreSQL**.',
+        'Bot promotion gated by **paired held-out evaluations** with confidence intervals.',
       ],
       links: [
         { label: 'GitHub — Beccaccino', url: 'https://github.com/francescobondi02/beccaccino' },
@@ -158,10 +158,10 @@ export const PROFILE: ProfileData = {
       period: 'High School – Present',
       islandId: 'hs-physicsnova',
       summary:
-        'Interactive browser physics lab built in high school to replace missing classroom equipment.',
+        'Browser **physics lab** built in high school to replace missing school gear.',
       bullets: [
-        '5 live simulators: Projectile Motion, Ideal Gas, Collisions, Michelson Interferometer, and Multimeter.',
-        'Includes trigonometry and SI-prefix practice games still used online today.',
+        '**5 simulators**: Projectile Motion, Ideal Gas, Collisions, Michelson Interferometer, Multimeter.',
+        '**2 practice games** for right-triangle trigonometry and SI prefixes.',
       ],
       links: [
         { label: 'Launch PhysicsNova Live', url: 'https://physicsnova-web.vercel.app/' },
@@ -223,10 +223,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 130.81,
     summary:
-      'Born in Ravenna, where classical piano at age 6 sparked a lifelong ear for 60s–90s songwriting.',
+      'Born in **Ravenna** — started **classical piano at age 6**, then fell for **60s–90s rock**.',
     highlights: [
-      'Trained on Mozart, Beethoven, and Chopin from age 6 before learning rock classics by ear.',
-      'Step onto the floor keys or play the upright piano for live Web Audio notes.',
+      'Studied **Mozart, Beethoven & Chopin** before learning rock classics by ear.',
+      'Step on floor keys or press **1–4** at the piano to watch me perform live.',
     ],
     techTags: ['Classical Piano', 'Mozart · Beethoven · Chopin', 'Beatles · Battisti · Pink Floyd · Oasis', 'Ear Training'],
     sequencePrompt: 'Read the signpost, step on a floor piano key, or inspect the vinyl crate.',
@@ -245,7 +245,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play C4 note',
         localPos: [-2.4, 0, 2.0],
         kind: 'instrument',
-        summary: 'Step or click to trigger a live C4 note — where piano began at age 6 in Ravenna.',
+        summary: 'Live **C4** key — where piano started at **age 6 in Ravenna**.',
         instrument: 'piano',
         noteIndex: 0,
       },
@@ -255,7 +255,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play D4 note',
         localPos: [-0.9, 0, 2.4],
         kind: 'instrument',
-        summary: 'Walk across the keys to voice a crisp D4 note over the Ravenna courtyard.',
+        summary: 'Walk across the floor tiles to play live **Web Audio** notes.',
         instrument: 'piano',
         noteIndex: 1,
       },
@@ -265,7 +265,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play warm E4 chord tone',
         localPos: [-2.2, 0, -2.0],
         kind: 'instrument',
-        summary: 'Mozart & Chopin roots mixed with Beatles, Battisti, Oasis, and Pink Floyd chords.',
+        summary: '**Mozart, Beethoven & Chopin** roots mixed with **60s–90s** chords.',
         instrument: 'piano',
         noteIndex: 2,
       },
@@ -276,10 +276,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [2.0, 0, 2.1],
         kind: 'milestone',
         summary:
-          'Discovering 60s–90s icons turned classical piano discipline into lifelong ear-playing.',
+          'Classical piano discipline met **60s–90s songwriting** and lifelong ear-playing.',
         bullets: [
-          'Started at age 6 in Ravenna studying Mozart, Beethoven, and Chopin.',
-          'Fell in love with The Beatles, Lucio Battisti, Oasis, and Pink Floyd — learning chords by ear.',
+          'Started at **age 6 in Ravenna** on **Mozart, Beethoven & Chopin**.',
+          'Fell for **The Beatles, Lucio Battisti, Oasis & Pink Floyd** — learned chords by ear.',
         ],
         tags: ['Beatles', 'Battisti', 'Oasis', 'Pink Floyd'],
       },
@@ -304,10 +304,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 146.83,
     summary:
-      'Built PhysicsNova in high school so classmates could run experiments missing from our lab.',
+      'Built **PhysicsNova** in high school to replace **missing lab equipment** with web sims.',
     highlights: [
-      '5 browser physics simulators and 2 practice games built for real classroom labs.',
-      'First taste of turning equations into interactive software people actually use.',
+      '**5 live simulators** and **2 practice games** built for real classmates.',
+      'First leap from classroom physics to **interactive software**.',
     ],
     techTags: ['PhysicsNova', 'JavaScript', 'HTML/CSS', 'Interactive Simulators', 'Michelson Interferometer'],
     links: [
@@ -332,10 +332,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Inspect mechanics & collision simulators',
         localPos: [2.1, 0, -1.9],
         kind: 'milestone',
-        summary: 'Our Ravenna high school lab lacked enough gear for hands-on experiments.',
+        summary: 'Our high school lab lacked gear — so we turned **websites into virtual labs**.',
         bullets: [
-          'My physics teacher showed how browser simulations could replace missing lab apparatus.',
-          'Built interactive kinematics, collisions, and ideal-gas exercises for classmates.',
+          'My **physics teacher** showed how browser sims could replace missing equipment.',
+          'Built **Projectile Motion, Collisions & Ideal Gas** simulators for students.',
         ],
         tags: ['Kinematics', 'Collisions', 'Ideal Gas', 'Classroom Lab'],
       },
@@ -346,10 +346,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [-2.1, 0, -1.8],
         kind: 'milestone',
         summary:
-          'Interactive virtual instruments for experiments too delicate or costly for school desks.',
+          'Virtual instruments for experiments too costly for school desks.',
         bullets: [
-          'Simulates a Michelson Interferometer, digital multimeter, and wave interference.',
-          'Includes right-triangle trigonometry and SI-prefix practice games.',
+          'Simulates a **Michelson Interferometer** and **digital multimeter**.',
+          'Adds **trigonometry** and **SI-prefix** practice games.',
         ],
         tags: ['Michelson Interferometer', 'Multimeter', 'Optics', 'SI Prefixes'],
       },
@@ -359,10 +359,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Launch PhysicsNova live in browser',
         localPos: [2.0, 0, 2.1],
         kind: 'portal',
-        summary: '"Physics you can actually see" — live simulator suite still online today.',
+        summary: '**"Physics you can actually see"** — live simulator suite still online.',
         bullets: [
-          '5 interactive physics simulators + 2 practice games in the browser.',
-          'Sparked my transition from classroom physics to software engineering.',
+          '**5 interactive simulators** + **2 practice games** in the browser.',
+          'Sparked my shift from physics curiosity to **software engineering**.',
         ],
         stats: [
           { value: '5', label: 'Simulators' },
@@ -392,10 +392,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 164.81,
     summary:
-      'Used 2020 lockdown to self-teach acoustic and electric guitar and start MACCHINA BOND.',
+      'Self-taught **acoustic & electric guitar** during 2020 lockdown and started **MACCHINA BOND**.',
     highlights: [
-      'Learned Beatles, Queen, and Oasis riffs from scratch through home recording sessions.',
-      'Strum the guitars, fire up the tube amp, or open the live Spotify timeline.',
+      'Learned **Beatles, Queen & Oasis** from scratch through home takes.',
+      'Switch between **Acoustic** and **Electric ⚡** stands to hear live performances.',
     ],
     techTags: ['Acoustic Guitar', 'Electric Guitar', 'Home Recording', 'MACCHINA BOND', 'Beatles · Queen · Oasis'],
     links: [
@@ -420,7 +420,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play Electric Guitar & Tube Amp solos',
         localPos: [-2.3, 0, -1.8],
         kind: 'instrument',
-        summary: 'Overdriven British tube-amp electric leads & power chords.',
+        summary: 'Overdriven **British tube-amp** electric leads & power chords.',
         instrument: 'electric-guitar',
         noteIndex: 0,
       },
@@ -430,7 +430,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play Acoustic Guitar fingerstyle & strums',
         localPos: [1.9, 0, -2.1],
         kind: 'instrument',
-        summary: 'Warm steel & nylon acoustic guitar — classical fingerpicking & open strums.',
+        summary: 'Warm **acoustic guitar** — classical fingerpicking & open strums.',
         instrument: 'acoustic-guitar',
         noteIndex: 2,
       },
@@ -440,7 +440,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play Electric Guitar through Tube Amp',
         localPos: [-2.2, 0, 1.8],
         kind: 'instrument',
-        summary: 'Glowing British tube overdrive and home-recording rig for electric solos.',
+        summary: 'Glowing **tube overdrive** & home-recording rig for late-night takes.',
         instrument: 'electric-guitar',
         noteIndex: 1,
       },
@@ -451,10 +451,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [1.6, 0, 2.2],
         kind: 'portal',
         summary:
-          'A chronological Spotify diary of every band and riff learned from 2020 lockdown onward.',
+          'My **Spotify timeline** tracking every band learned from **2020 lockdown** to today.',
         bullets: [
-          'Taught myself acoustic & electric guitar to play Beatles, Queen, and Oasis.',
-          'Never joined a band — just home recordings and pure love for playing.',
+          'Self-taught **acoustic & electric guitar** playing **Beatles, Queen & Oasis**.',
+          'No official band — just **home recordings** and pure joy of playing.',
         ],
         tags: ['Beatles', 'Queen', 'Oasis', 'Home Recording'],
         externalUrl: 'https://open.spotify.com/playlist/3mn3ysYKqmSDIQeOoZ9jP7',
@@ -480,10 +480,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 174.61,
     summary:
-      'Three intense years in Milan: 110/110 cum laude at Polimi, lifelong flatmates, and Beccaccino.',
+      'Three years in Milan: **110/110 cum laude** at Polimi, great flatmates, and **Beccaccino**.',
     highlights: [
-      'Graduated 110/110 cum laude in CSE with two merit scholarships at Politecnico di Milano.',
-      'Shipped Beccaccino, a real-time 4-player card game powered by self-play PPO bots.',
+      'Graduated **110/110 cum laude** in CSE with **2 merit scholarships**.',
+      'Built **Beccaccino** — 4-player online card game with **PPO self-play** bots.',
     ],
     techTags: ['110/110 cum laude', 'React', 'TypeScript', 'Node.js', 'PostgreSQL', 'PPO Self-Play'],
     links: [
@@ -508,10 +508,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Inspect Polimi degree & scholarships',
         localPos: [-2.1, 0, -1.9],
         kind: 'milestone',
-        summary: 'Graduated top of class in Computer Science & Engineering at Politecnico di Milano.',
+        summary: 'Top-honors **Computer Science & Engineering** BSc at **Politecnico di Milano**.',
         bullets: [
-          'Awarded Best Freshmen and Outstanding Non-Resident Students merit scholarships.',
-          'Built strong foundations across algorithms, systems, software engineering, and ML.',
+          'Won **Best Freshmen** and **Outstanding Non-Resident** merit scholarships.',
+          'Deep foundations in **algorithms, systems, software engineering** & ML.',
         ],
         stats: [
           { value: '110L', label: 'Cum Laude' },
@@ -526,10 +526,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [-1.9, 0, 2.1],
         kind: 'milestone',
         summary:
-          'Three unforgettable years balancing intense engineering sprints with Milan city life.',
+          'Intense engineering sprints balanced by **Milan nights** with flatmates & peers.',
         bullets: [
-          'Late-night team project builds with close university peers.',
-          'Nights out across Milan with flatmates who made the city feel like home.',
+          'Built ambitious **team projects** late into the night with close peers.',
+          'Unforgettable **nights out in Milan** with flatmates who made it home.',
         ],
         tags: ['Milan', 'Team Projects', 'University Life'],
       },
@@ -539,10 +539,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Open Beccaccino GitHub repository',
         localPos: [2.2, 0, -1.7],
         kind: 'portal',
-        summary: 'Real-time 4-player Italian card game with self-play reinforcement learning bots.',
+        summary: 'Real-time **4-player card game** with **RL self-play bots**.',
         bullets: [
-          'Full-stack TypeScript, React, Node.js, and PostgreSQL multiplayer engine.',
-          'Bots trained via behavioral cloning + PPO self-play, gated by confidence-interval evals.',
+          'Built with **React, TypeScript, Node.js** & **PostgreSQL**.',
+          'Trained via **behavioral cloning + PPO self-play** with confidence-interval evals.',
         ],
         tags: ['TypeScript', 'React', 'PostgreSQL', 'PPO Self-Play'],
         externalUrl: 'https://github.com/francescobondi02/beccaccino',
@@ -568,10 +568,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 196.0,
     summary:
-      'Informatics exchange at TUM in Munich — tackling tough exams in English outside Italy.',
+      '**TUM Informatics** exchange in Munich — first **English exams** abroad & **Oktoberfest**.',
     highlights: [
-      'Passed rigorous Informatics courses in English during my first semester living abroad.',
-      'Balanced intense problem sets with Munich beer gardens, Oktoberfest, and new friends.',
+      'Passed tough **Informatics exams in English** outside Italy.',
+      'Balanced study weeks with **Munich beer gardens** & **Oktoberfest**.',
     ],
     techTags: ['TUM Informatics', 'English Academic Leap', 'Munich Exchange', 'International Teamwork'],
     sequencePrompt: 'Read the signpost, check the TUM exam desk, or visit the Oktoberfest bench.',
@@ -591,10 +591,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [-2.1, 0, -1.8],
         kind: 'terminal',
         summary:
-          'Informatics exchange at Technical University of Munich — first academic test abroad.',
+          'First academic leap abroad at **Technical University of Munich (TUM)**.',
         bullets: [
-          'First time studying and passing notoriously demanding exams in English outside Italy.',
-          'Proved I could thrive in an international technical environment.',
+          'First time taking lectures & **tough exams in English** outside Italy.',
+          'Proved I could thrive in an **international engineering** setting.',
         ],
         tags: ['TUM Informatics', 'English Coursework', 'Munich'],
       },
@@ -604,10 +604,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Read Munich beer gardens & international life',
         localPos: [2.0, 0, 1.9],
         kind: 'milestone',
-        summary: 'Unforgettable Bavarian autumn alongside students from all over Europe.',
+        summary: 'Bavarian autumn with friends from across Europe.',
         bullets: [
-          'Oktoberfest tents, Munich beer gardens, and new friendships after tough problem sets.',
-          'Turned the fear of moving abroad into excitement for my next chapter in Zurich.',
+          '**Oktoberfest** tents and **Munich beer gardens** after intense problem sets.',
+          'Turned moving abroad into excitement for **ETH Zurich**.',
         ],
         tags: ['Oktoberfest', 'Munich Exchange', 'International Friends'],
       },
@@ -632,10 +632,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 220.0,
     summary:
-      'MSc in Robotics at ETH Zurich (GPA 5.3/6.0), CVG Lab research, and Alpine ski weekends.',
+      '**ETH Zurich MSc Robotics (5.3/6.0)**, **CVG Lab** vision research & **ML Visualization**.',
     highlights: [
-      'Studied visual representation alignment across LLaVA and VIRAL at ETH CVG Lab.',
-      'Created an interactive browser walkthrough of GPT and Transformer internals.',
+      'Studied multimodal alignment (**LLaVA, VIRAL**) at **ETH CVG Lab**.',
+      'Built an interactive browser tour of **GPT & Transformer** internals.',
     ],
     techTags: ['ETH Robotics (5.3/6.0)', 'LLaVA & VIRAL', 'ML Visualization', 'RoPE · KV Cache · FlashAttention · MoE'],
     links: [
@@ -669,10 +669,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [-2.3, 0, 2.0],
         kind: 'milestone',
         summary:
-          'Fast-paced Zurich life — studying late, skiing weekends, and leveling up professionally.',
+          'Fast-paced **Zurich life** — late-night builds, **Alpine skiing** & career leap.',
         bullets: [
-          'Late-night ETH project marathons balanced by Alpine ski days and city nights with friends.',
-          'Sharpened engineering rigor while preparing for top international tech roles.',
+          'Late-night ETH marathons balanced by **Swiss Alps ski days** and city nights.',
+          'Leveled up engineering rigor while targeting **top international roles**.',
         ],
         tags: ['Swiss Alps', 'Zurich', 'ETH Life'],
       },
@@ -682,10 +682,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Inspect multimodal LLM attention alignment',
         localPos: [-2.0, 0, -2.0],
         kind: 'terminal',
-        summary: 'MSc in Robotics, Systems and Control (GPA 5.3/6.0) + multimodal vision research.',
+        summary: 'MSc in **Robotics, Systems & Control (GPA 5.3/6.0)** + multimodal vision research.',
         bullets: [
-          'Coursework in Advanced ML, Probabilistic AI, Deep Learning, and Large Language Models.',
-          'CVG Lab project analyzing visual attention alignment across LLaVA and VIRAL layers.',
+          'Courses: **Advanced ML**, Probabilistic AI, **Deep Learning** & **LLMs**.',
+          '**CVG Lab** project probing visual attention across **LLaVA & VIRAL** layers.',
         ],
         stats: [
           { value: '5.3 / 6', label: 'ETH GPA' },
@@ -701,10 +701,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [2.2, 0, -1.8],
         kind: 'portal',
         summary:
-          'Created after spotting a gap on the web for intuitive, hands-on Transformer visuals.',
+          'Built to fill a web gap for **hands-on, visual Transformer intuition**.',
         bullets: [
-          'Zoomable step-by-step GPT walkthrough: tokens, attention, RoPE, KV cache, FlashAttention & MoE.',
-          'Built in dependency-free HTML/CSS/JS so anyone can explore LLM internals live.',
+          'Zoomable **GPT tour**: tokens, attention, **RoPE, KV cache, FlashAttention & MoE**.',
+          'Zero-dependency **HTML/CSS/JS** — explore live in any browser.',
         ],
         tags: ['Attention & RoPE', 'KV Cache', 'FlashAttention', 'Mixture of Experts'],
         externalUrl: 'https://francescobondi02.github.io/ml-visualization/',
@@ -733,10 +733,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 246.94,
     summary:
-      'SDE Intern at Amazon Madrid — shipped a multi-agent AWS workflow and earned "Inclined".',
+      '**Amazon Madrid SDE Intern** — shipped a **multi-agent AWS pipeline** & earned **"Inclined"**.',
     highlights: [
-      'Automated 5 Fire TV failure-triage steps on AWS Bedrock, AgentCore, and DynamoDB.',
-      'Loved Madrid’s sun and open team spirit while earning an "Inclined" return outcome.',
+      'Automated **5 Fire TV triage steps** on **AWS Bedrock & AgentCore**.',
+      'Loved **Madrid sun & team culture** while earning **"Inclined"**.',
     ],
     techTags: ['Inclined Outcome', 'Amazon Bedrock', 'Bedrock AgentCore', 'MCP Knowledge Graph', 'Python & Java', 'DynamoDB'],
     sequencePrompt: 'Read the signpost, pull the Bedrock lever, or inspect the MCP graph and Madrid plaza.',
@@ -755,10 +755,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Trigger 5-step multi-agent AWS pipeline',
         localPos: [-2.1, 0, -1.9],
         kind: 'terminal',
-        summary: 'Production multi-agent LLM pipeline replacing 5 manual certification triage steps.',
+        summary: 'Production **multi-agent LLM pipeline** replacing **5 manual triage steps**.',
         bullets: [
-          'Automated log analysis, ticket lookup, deduplication, updates, and owner-team routing.',
-          'Shipped in Python & Java on AWS Bedrock, AgentCore, and DynamoDB with CI/CD & monitoring.',
+          'Automated **log analysis, dedup, ticket updates** & **owner-team routing**.',
+          'Shipped in **Python & Java** on **Bedrock, AgentCore & DynamoDB**.',
         ],
         stats: [
           { value: '~840', label: 'Failed Tests' },
@@ -773,10 +773,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Inspect daily-refreshed agent graph',
         localPos: [2.1, 0, -1.8],
         kind: 'terminal',
-        summary: 'Org-wide codebase graph exposed to LLM agents via Model Context Protocol servers.',
+        summary: 'Org-wide **codebase graph** served to agents via **MCP servers**.',
         bullets: [
-          'Refreshes daily so triage agents retrieve exact service ownership and code context.',
-          'Adopted as lasting team infrastructure still running in production after the internship.',
+          '**Daily refresh** gives triage agents exact ownership & code context.',
+          'Still running as **production team infrastructure** after my internship.',
         ],
         tags: ['MCP Servers', 'Knowledge Graph', 'Agentic Retrieval'],
       },
@@ -786,10 +786,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Read Madrid team culture & Inclined outcome',
         localPos: [1.9, 0, 2.1],
         kind: 'milestone',
-        summary: 'Warm sun, open people, and a team that knew how to chill together and push hard.',
+        summary: '**Warm sun, open people** & a team that chilled together and pushed hard.',
         bullets: [
-          "Loved Madrid's energy and welcoming culture — a refreshing contrast to northern winters.",
-          'Gave my absolute best as an SDE Intern and earned an "Inclined" hiring outcome.',
+          'Loved **Madrid’s warmth & energy** — a bright contrast to northern winters.',
+          'Gave my best as an SDE Intern and earned an **"Inclined"** hiring outcome.',
         ],
         stats: [
           { value: 'Inclined ★', label: 'SDE Outcome' },
@@ -818,10 +818,10 @@ export const ISLANDS: IslandSpec[] = [
     },
     bgmRootHz: 261.63,
     summary:
-      "ETH Master's Thesis at Microsoft Spatial AI Lab — generative 3D hand-object AI on 8× H100s.",
+      "**ETH Master's Thesis** at **Microsoft Spatial AI Lab** — 3D hand-object AI on **8× H100s**.",
     highlights: [
-      'Training VQ-VAE + LoRA-tuned Qwen2.5-0.5B on an 8× H100 Azure ML cluster in Zurich.',
-      'Available full-time for ML, Computer Vision, and Robotics roles from March 2027.',
+      'Training **VQ-VAE + Qwen2.5-0.5B LoRA** on an **8× H100 Azure ML** node.',
+      'Available full-time for **ML, CV & Robotics** roles from **March 2027**.',
     ],
     techTags: ['PyTorch', 'VQ-VAE', 'Qwen2.5-0.5B LoRA', 'Azure ML 8× H100', 'Phi-3 Smart Glasses (CNSG)'],
     links: [
@@ -855,10 +855,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [-2.1, 0, -2.0],
         kind: 'terminal',
         summary:
-          "Generative 3D hand-object interaction at Microsoft's competitive Spatial AI Lab.",
+          'Generative **3D hand-object interaction** at **Microsoft Spatial AI Lab**.',
         bullets: [
-          'Combines VQ-VAE motion tokens with LoRA-tuned Qwen2.5-0.5B on an 8× H100 Azure ML node.',
-          'Built custom LLM agent skills to submit, monitor, and diagnose distributed GPU runs.',
+          'Pairs **VQ-VAE motion tokens** with **Qwen2.5-0.5B LoRA** on **8× H100 Azure ML**.',
+          'Built **LLM agent skills** to launch, monitor, and debug GPU runs.',
         ],
         stats: [
           { value: '8× H100', label: 'Azure ML' },
@@ -872,10 +872,10 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Open Smart Glasses CNSG on GitHub',
         localPos: [2.1, 0, -2.0],
         kind: 'portal',
-        summary: 'On-device conversational navigation from a single RGB frame with Microsoft.',
+        summary: '**Sub-second** on-device indoor guidance from a single RGB frame.',
         bullets: [
-          'Fine-tuned Phi-3 with LoRA for sub-second indoor guidance on smart glasses.',
-          'Rated comparable to GPT-4 on instruction clarity and naturalness by human evaluators.',
+          'Fine-tuned **Phi-3 with LoRA** for real-time smart-glasses navigation.',
+          'Rated **comparable to GPT-4** on clarity and naturalness.',
         ],
         tags: ['Phi-3 LoRA', 'Smart Glasses', 'On-Device Vision'],
         externalUrl: 'https://github.com/rzninvo/CNSG',
@@ -886,7 +886,7 @@ export const ISLANDS: IslandSpec[] = [
         actionHint: 'Play lush poly-synth chord stab',
         localPos: [-2.0, 0, 2.0],
         kind: 'instrument',
-        summary: 'Warm polyphonic synth pad — jam live over the Zurich summit.',
+        summary: 'Warm **poly-synth pad** — jam live over the Zurich summit.',
         instrument: 'synth',
         noteIndex: 0,
       },
@@ -897,10 +897,10 @@ export const ISLANDS: IslandSpec[] = [
         localPos: [2.0, 0, 2.0],
         kind: 'portal',
         summary:
-          "Finishing my ETH Master's Thesis at Microsoft Zurich — ready for full-time ML/SWE roles.",
+          "Wrapping my **ETH Master's Thesis** — open to **full-time ML / SWE roles**.",
         bullets: [
-          'EU citizen in Zurich, open to relocation (part-time earlier, full-time from Mar 2027).',
-          'Reach out anytime via LinkedIn, GitHub, or email.',
+          '**EU citizen** in Zurich, **open to relocate** (part-time now, full-time **Mar 2027**).',
+          'Reach out anytime via **LinkedIn, GitHub**, or **email**.',
         ],
         tags: ['ML & Vision', 'Robotics', 'Zurich · Open to Relocate'],
         externalUrl: 'https://www.linkedin.com/in/francescobondi02/',
